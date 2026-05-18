@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Trafford afvalinzameling",
-        "description": "Selecteer uw inzameldag en kalendertype.\n\nAls u deze niet kent, ga [hier](https://legacy.trafford.gov.uk/bincollections) om ze te vinden.",
+        "description": "Selecteer uw inzameldag en kalendertype.\n\nAls u deze niet kent, ga [hier]({schedule_url}) om ze te vinden.",
         "data": {
           "weekday": "Inzameldag",
           "calendar": "Kalendertype"

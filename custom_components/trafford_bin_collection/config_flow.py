@@ -15,7 +15,11 @@ class TraffordBinCollectionConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 vol.Required(CONF_WEEKDAY, default="Monday"): vol.In(ALLOWED_WEEKDAYS),
                 vol.Required(CONF_CALENDAR, default="A"): vol.In(CALENDARS),
             })
-            return self.async_show_form(step_id="user", data_schema=schema)
+            return self.async_show_form(
+                step_id="user",
+                data_schema=schema,
+                description_placeholders={"schedule_url": "https://legacy.trafford.gov.uk/bincollections"},
+            )
 
         # One instance per (weekday, calendar)
         await self.async_set_unique_id(f"{user_input[CONF_WEEKDAY]}_{user_input[CONF_CALENDAR]}")

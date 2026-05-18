@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Trafford jätteenkeräys",
-        "description": "Valitse keräyspäivä ja kalenterityyppi.\n\nJos et tiedä niitä, mene [tänne](https://legacy.trafford.gov.uk/bincollections) selvittämään ne.",
+        "description": "Valitse keräyspäivä ja kalenterityyppi.\n\nJos et tiedä niitä, mene [tänne]({schedule_url}) selvittämään ne.",
         "data": {
           "weekday": "Keräyspäivä",
           "calendar": "Kalenterityyppi"

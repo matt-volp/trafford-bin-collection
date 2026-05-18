@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Trafford renovasjon",
-        "description": "Velg hentedag og kalendertype.\n\nHvis du ikke kjenner dem, gå [hit](https://legacy.trafford.gov.uk/bincollections) for å finne dem.",
+        "description": "Velg hentedag og kalendertype.\n\nHvis du ikke kjenner dem, gå [hit]({schedule_url}) for å finne dem.",
         "data": {
           "weekday": "Hentedag",
           "calendar": "Kalendertype"

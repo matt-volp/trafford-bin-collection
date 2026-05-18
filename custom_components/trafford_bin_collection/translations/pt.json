@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Coleta de lixo de Trafford",
-        "description": "Selecione seu dia de coleta e tipo de calendário.\n\nSe você não os conhece, vá [aqui](https://legacy.trafford.gov.uk/bincollections) para descobri-los.",
+        "description": "Selecione seu dia de coleta e tipo de calendário.\n\nSe você não os conhece, vá [aqui]({schedule_url}) para descobri-los.",
         "data": {
           "weekday": "Dia de coleta",
           "calendar": "Tipo de calendário"

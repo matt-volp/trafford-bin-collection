@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Collecte des poubelles de Trafford",
-        "description": "Sélectionnez votre jour de collecte et votre type de calendrier.\n\nSi vous ne les connaissez pas, allez [ici](https://legacy.trafford.gov.uk/bincollections) pour les trouver.",
+        "description": "Sélectionnez votre jour de collecte et votre type de calendrier.\n\nSi vous ne les connaissez pas, allez [ici]({schedule_url}) pour les trouver.",
         "data": {
           "weekday": "Jour de collecte",
           "calendar": "Type de calendrier"

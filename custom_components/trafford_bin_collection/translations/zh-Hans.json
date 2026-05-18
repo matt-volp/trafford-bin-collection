@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Trafford垃圾收集",
-        "description": "选择您的收集日和日历类型。\n\n如果您不知道，请[点击此处](https://legacy.trafford.gov.uk/bincollections)查找。",
+        "description": "选择您的收集日和日历类型。\n\n如果您不知道，请[点击此处]({schedule_url})查找。",
         "data": {
           "weekday": "收集日",
           "calendar": "日历类型"

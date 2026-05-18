@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Odbiór śmieci w Trafford",
-        "description": "Wybierz dzień odbioru i typ kalendarza.\n\nJeśli ich nie znasz, przejdź [tutaj](https://legacy.trafford.gov.uk/bincollections), aby je znaleźć.",
+        "description": "Wybierz dzień odbioru i typ kalendarza.\n\nJeśli ich nie znasz, przejdź [tutaj]({schedule_url}), aby je znaleźć.",
         "data": {
           "weekday": "Dzień odbioru",
           "calendar": "Typ kalendarza"

@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Trafford sophämtning",
-        "description": "Välj din hämtningsdag och kalendertyp.\n\nOm du inte känner till dem, gå [hit](https://legacy.trafford.gov.uk/bincollections) för att ta reda på dem.",
+        "description": "Välj din hämtningsdag och kalendertyp.\n\nOm du inte känner till dem, gå [hit]({schedule_url}) för att ta reda på dem.",
         "data": {
           "weekday": "Hämtningsdag",
           "calendar": "Kalendertyp"

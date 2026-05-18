@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Trafford affaldsindsamling",
-        "description": "Vælg din afhentningsdag og kalendertype.\n\nHvis du ikke kender dem, gå [her](https://legacy.trafford.gov.uk/bincollections) for at finde dem.",
+        "description": "Vælg din afhentningsdag og kalendertype.\n\nHvis du ikke kender dem, gå [her]({schedule_url}) for at finde dem.",
         "data": {
           "weekday": "Afhentningsdag",
           "calendar": "Kalendertype"

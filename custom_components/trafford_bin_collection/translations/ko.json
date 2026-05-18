@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Trafford 쓰레기 수거",
-        "description": "수거일과 캘린더 유형을 선택하세요.\n\n모르는 경우 [여기](https://legacy.trafford.gov.uk/bincollections)에서 확인하세요.",
+        "description": "수거일과 캘린더 유형을 선택하세요.\n\n모르는 경우 [여기]({schedule_url})에서 확인하세요.",
         "data": {
           "weekday": "수거일",
           "calendar": "캘린더 유형"
