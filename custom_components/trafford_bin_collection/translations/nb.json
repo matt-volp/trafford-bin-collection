@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Trafford renovasjon",
+        "description": "Velg hentedag og kalendertype.\n\nHvis du ikke kjenner dem, gå [hit](https://legacy.trafford.gov.uk/bincollections) for å finne dem.",
+        "data": {
+          "weekday": "Hentedag",
+          "calendar": "Kalendertype"
+        }
+      },
+      "reconfigure": {
+        "title": "Konfigurer Trafford renovasjon på nytt",
+        "description": "Oppdater hentedag og kalendertype.",
+        "data": {
+          "weekday": "Hentedag",
+          "calendar": "Kalendertype"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Konfigurasjon oppdatert."
+    }
+  }
+}

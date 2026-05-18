@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Recogida de basura de Trafford",
+        "description": "Seleccione su día de recogida y tipo de calendario.\n\nSi no los conoce, vaya [aquí](https://legacy.trafford.gov.uk/bincollections) para averiguarlos.",
+        "data": {
+          "weekday": "Día de recogida",
+          "calendar": "Tipo de calendario"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar la recogida de basura de Trafford",
+        "description": "Actualice su día de recogida y tipo de calendario.",
+        "data": {
+          "weekday": "Día de recogida",
+          "calendar": "Tipo de calendario"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Configuración actualizada correctamente."
+    }
+  }
+}

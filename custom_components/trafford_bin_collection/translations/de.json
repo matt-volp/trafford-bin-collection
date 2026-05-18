@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Trafford Müllabfuhr",
+        "description": "Wählen Sie Ihren Abfuhrtag und Kalendertyp.\n\nWenn Sie diese nicht kennen, gehen Sie [hier](https://legacy.trafford.gov.uk/bincollections), um sie herauszufinden.",
+        "data": {
+          "weekday": "Abfuhrtag",
+          "calendar": "Kalendertyp"
+        }
+      },
+      "reconfigure": {
+        "title": "Trafford Müllabfuhr neu konfigurieren",
+        "description": "Aktualisieren Sie Ihren Abfuhrtag und Kalendertyp.",
+        "data": {
+          "weekday": "Abfuhrtag",
+          "calendar": "Kalendertyp"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Konfiguration erfolgreich aktualisiert."
+    }
+  }
+}

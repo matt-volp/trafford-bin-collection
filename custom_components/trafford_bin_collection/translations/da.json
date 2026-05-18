@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Trafford affaldsindsamling",
+        "description": "Vælg din afhentningsdag og kalendertype.\n\nHvis du ikke kender dem, gå [her](https://legacy.trafford.gov.uk/bincollections) for at finde dem.",
+        "data": {
+          "weekday": "Afhentningsdag",
+          "calendar": "Kalendertype"
+        }
+      },
+      "reconfigure": {
+        "title": "Omkonfigurer Trafford affaldsindsamling",
+        "description": "Opdater din afhentningsdag og kalendertype.",
+        "data": {
+          "weekday": "Afhentningsdag",
+          "calendar": "Kalendertype"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Konfiguration opdateret."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Trafford Bin Collection",
+        "description": "Select your collection day and calendar type.\n\nIf you don't know them, go [here](https://legacy.trafford.gov.uk/bincollections) to find out.",
+        "data": {
+          "weekday": "Collection Day",
+          "calendar": "Calendar Type"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Trafford Bin Collection",
+        "description": "Update your collection day and calendar type.",
+        "data": {
+          "weekday": "Collection Day",
+          "calendar": "Calendar Type"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Configuration updated successfully."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Odbiór śmieci w Trafford",
+        "description": "Wybierz dzień odbioru i typ kalendarza.\n\nJeśli ich nie znasz, przejdź [tutaj](https://legacy.trafford.gov.uk/bincollections), aby je znaleźć.",
+        "data": {
+          "weekday": "Dzień odbioru",
+          "calendar": "Typ kalendarza"
+        }
+      },
+      "reconfigure": {
+        "title": "Zmień konfigurację odbioru śmieci w Trafford",
+        "description": "Zaktualizuj dzień odbioru i typ kalendarza.",
+        "data": {
+          "weekday": "Dzień odbioru",
+          "calendar": "Typ kalendarza"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Konfiguracja zaktualizowana pomyślnie."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Coleta de lixo de Trafford",
+        "description": "Selecione seu dia de coleta e tipo de calendário.\n\nSe você não os conhece, vá [aqui](https://legacy.trafford.gov.uk/bincollections) para descobri-los.",
+        "data": {
+          "weekday": "Dia de coleta",
+          "calendar": "Tipo de calendário"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar coleta de lixo de Trafford",
+        "description": "Atualize seu dia de coleta e tipo de calendário.",
+        "data": {
+          "weekday": "Dia de coleta",
+          "calendar": "Tipo de calendário"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Configuração atualizada com sucesso."
+    }
+  }
+}

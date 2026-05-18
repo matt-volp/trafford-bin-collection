@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Trafford垃圾收集",
+        "description": "选择您的收集日和日历类型。\n\n如果您不知道，请[点击此处](https://legacy.trafford.gov.uk/bincollections)查找。",
+        "data": {
+          "weekday": "收集日",
+          "calendar": "日历类型"
+        }
+      },
+      "reconfigure": {
+        "title": "重新配置Trafford垃圾收集",
+        "description": "更新您的收集日和日历类型。",
+        "data": {
+          "weekday": "收集日",
+          "calendar": "日历类型"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "配置更新成功。"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Trafford 쓰레기 수거",
+        "description": "수거일과 캘린더 유형을 선택하세요.\n\n모르는 경우 [여기](https://legacy.trafford.gov.uk/bincollections)에서 확인하세요.",
+        "data": {
+          "weekday": "수거일",
+          "calendar": "캘린더 유형"
+        }
+      },
+      "reconfigure": {
+        "title": "Trafford 쓰레기 수거 재구성",
+        "description": "수거일과 캘린더 유형을 업데이트합니다.",
+        "data": {
+          "weekday": "수거일",
+          "calendar": "캘린더 유형"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "구성이 성공적으로 업데이트되었습니다."
+    }
+  }
+}

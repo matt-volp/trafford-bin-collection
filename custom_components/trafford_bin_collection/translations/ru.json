@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Сбор мусора Trafford",
+        "description": "Выберите день сбора и тип календаря.\n\nЕсли вы их не знаете, перейдите [сюда](https://legacy.trafford.gov.uk/bincollections), чтобы узнать.",
+        "data": {
+          "weekday": "День сбора",
+          "calendar": "Тип календаря"
+        }
+      },
+      "reconfigure": {
+        "title": "Переконфигурировать сбор мусора Trafford",
+        "description": "Обновите день сбора и тип календаря.",
+        "data": {
+          "weekday": "День сбора",
+          "calendar": "Тип календаря"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Конфигурация успешно обновлена."
+    }
+  }
+}

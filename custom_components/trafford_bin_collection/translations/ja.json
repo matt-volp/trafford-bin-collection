@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Traffordゴミ収集",
+        "description": "収集日とカレンダータイプを選択してください。\n\nわからない場合は、[こちら](https://legacy.trafford.gov.uk/bincollections)で確認してください。",
+        "data": {
+          "weekday": "収集日",
+          "calendar": "カレンダータイプ"
+        }
+      },
+      "reconfigure": {
+        "title": "Traffordゴミ収集を再設定",
+        "description": "収集日とカレンダータイプを更新します。",
+        "data": {
+          "weekday": "収集日",
+          "calendar": "カレンダータイプ"
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "設定が正常に更新されました。"
+    }
+  }
+}
