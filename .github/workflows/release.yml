@@ -15,8 +15,8 @@ jobs:
 
       - name: Create zip
         run: |
-          cd custom_components
-          zip -r ../trafford_bin_collection.zip trafford_bin_collection/
+          cd custom_components/trafford_bin_collection
+          zip -r ../../trafford_bin_collection.zip . -x '*/__pycache__/*' '*.pyc'
 
       - name: Create GitHub release
         uses: softprops/action-gh-release@v2
