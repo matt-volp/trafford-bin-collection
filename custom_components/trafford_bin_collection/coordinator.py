@@ -7,15 +7,11 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.event import async_track_point_in_time
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 from homeassistant.util import dt as dt_util
-from homeassistant.helpers.aiohttp_client import async_get_clientsession
-
-from bs4 import BeautifulSoup
 
 from .const import DOMAIN, ALL_BINS
 from .schedule import active_notices, calculate_next_collection_date, VariantSchedule
 
 _LOGGER = logging.getLogger(__name__)
-DISRUPTIONS_URL = "https://www.trafford.gov.uk/rubbish-and-recycling/disruptions"
 
 
 class TraffordBinCoordinator(DataUpdateCoordinator[dict]):
@@ -89,9 +85,6 @@ class TraffordBinCoordinator(DataUpdateCoordinator[dict]):
             day_names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
             collection_day = day_names[next_collection_date.weekday()]
 
-        # Fetch disruption notice
-        disruption_notice = await self._fetch_disruption_notice()
-
         return {
             "today": today,
             "per_bin": per_bin,
@@ -99,28 +92,5 @@ class TraffordBinCoordinator(DataUpdateCoordinator[dict]):
             "next_bin_type": next_bin_type,
             "days_until_next": days_until_next,
             "collection_day": collection_day,
-            "disruption_notice": disruption_notice,
             "schedule_notices": active_notices(self._schedule, today),
         }
-
-    async def _fetch_disruption_notice(self) -> str | None:
-        """Fetch the disruption notice from Trafford Council website."""
-        try:
-            session = async_get_clientsession(self.hass)
-            async with session.get(DISRUPTIONS_URL, timeout=10) as response:
-                if response.status != 200:
-                    _LOGGER.warning("Failed to fetch disruptions page: HTTP %s", response.status)
-                    return None
-                
-                html = await response.text()
-                soup = BeautifulSoup(html, "html.parser")
-                
-                # Find the callout paragraph
-                callout = soup.find("p", class_="callout")
-                if callout:
-                    return callout.get_text(strip=True)
-                
-                return None
-        except Exception as e:
-            _LOGGER.error("Error fetching disruption notice: %s", e)
-            return None

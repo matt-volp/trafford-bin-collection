@@ -10,7 +10,6 @@ A custom integration for Home Assistant that tracks bin collection schedules for
 
 - 🗑️ **Multi-Bin Support**: Track all four bin types (Green, Black, Grey, and Blue)
 - 🔔 **Per Bin Sensors**: Track next collection date and days until collection for each bin
-- 🔄 **Disruption Notice**: Retrieves any disruption notices from the website (the council is slow at removing messages, so these may become out of date)
 - ⚙️ **Easy Configuration**: Simple UI-based setup
 - 🌍 **Multi-Language Support**: Set up available in 16 languages
 
@@ -77,8 +76,9 @@ Once configured, the integration creates the following entities:
 
 ### Binary Sensors
 
-- `binary_sensor.service_disruption`: ON when there's a service disruption notice from Trafford Council (includes message in attributes)
 - `binary_sensor.collection_change`: ON from a week before a planned change to your collections until it's over, such as moved or suspended collections at Christmas and New Year (the reason is in the `message` attribute)
+
+> **Service disruptions:** earlier versions had a `binary_sensor.service_disruption` entity that read the council's disruptions page. Since October 2026 the council website blocks automated requests, so that sensor was removed in 1.1.0 and is deleted automatically when you upgrade. Check [trafford.gov.uk/bin-disruptions](https://www.trafford.gov.uk/bin-disruptions) for unplanned disruptions.
 
 ## Contributing
 

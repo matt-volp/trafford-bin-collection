@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.helpers import entity_registry as er
 
 from .const import DOMAIN
 
@@ -9,6 +10,15 @@ PLATFORMS = ["sensor", "binary_sensor"]
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     hass.data.setdefault(DOMAIN, {})
+
+    # The Service Disruption binary sensor was removed in 1.1.0 because the
+    # council website now blocks automated requests. Drop its registry entry
+    # so it doesn't linger as an orphaned "unavailable" entity.
+    registry = er.async_get(hass)
+    if old_entity_id := registry.async_get_entity_id(
+        "binary_sensor", DOMAIN, f"{entry.entry_id}_disruption_notice"
+    ):
+        registry.async_remove(old_entity_id)
 
     # 1) Load the chosen variant schedule (based on config flow selection)
     from .variants import get_variant_schedule
