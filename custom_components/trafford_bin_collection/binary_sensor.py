@@ -76,5 +76,4 @@ class CollectionChangeBinarySensor(CoordinatorEntity[TraffordBinCoordinator], Bi
         notices = self.coordinator.data.get("schedule_notices") or []
         return {
             "message": " ".join(notices) if notices else "No changes to your collections",
-            "notices": notices,
         }
