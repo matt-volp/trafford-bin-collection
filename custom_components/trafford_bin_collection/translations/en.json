@@ -21,15 +21,5 @@
     "abort": {
       "reconfigure_successful": "Configuration updated successfully."
     }
-  },
-  "issues": {
-    "rota_ending_soon": {
-      "title": "{weekday} bin collection calendar ends soon",
-      "description": "The {weekday} collection rota built into Trafford Bin Collection ends on {end_date}. After that date its sensors will become unavailable.\n\nUpdate the integration (via HACS or from [the releases page]({releases_url})) once a version with the new council calendar is available."
-    },
-    "rota_expired": {
-      "title": "{weekday} bin collection calendar has ended",
-      "description": "The {weekday} collection rota built into Trafford Bin Collection ended on {end_date}, so its sensors are unavailable.\n\nUpdate the integration (via HACS or from [the releases page]({releases_url})) to get the new council calendar."
-    }
   }
 }

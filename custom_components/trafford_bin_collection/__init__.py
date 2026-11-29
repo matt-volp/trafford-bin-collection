@@ -18,7 +18,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     # 2) Create coordinator and do first refresh
     from .coordinator import TraffordBinCoordinator
-    coordinator = TraffordBinCoordinator(hass, schedule, weekday)
+    coordinator = TraffordBinCoordinator(hass, schedule)
     await coordinator.async_config_entry_first_refresh()
 
     # 3) Store for platforms to use
@@ -41,16 +41,3 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         hass.data[DOMAIN].pop(entry.entry_id, None)
 
     return unloaded
-
-async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
-    """Remove the rota repair issue if no other entry uses this weekday."""
-    from homeassistant.helpers import issue_registry as ir
-    from .coordinator import rota_issue_id
-
-    weekday = entry.data["weekday"]
-    others = [
-        e for e in hass.config_entries.async_entries(DOMAIN)
-        if e.entry_id != entry.entry_id and e.data.get("weekday") == weekday
-    ]
-    if not others:
-        ir.async_delete_issue(hass, DOMAIN, rota_issue_id(weekday))
