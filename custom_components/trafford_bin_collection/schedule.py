@@ -18,6 +18,26 @@ class VariantSchedule:
     # Green bin/caddy: scheduled date -> actual date, or None if not collected that week
     green_overrides: dict[date, date | None] = field(default_factory=dict)
 
+    # Explanations of schedule changes, shown by the Collection Change sensor
+    notices: tuple[CollectionNotice, ...] = ()
+
+@dataclass(frozen=True)
+class CollectionNotice:
+    start: date  # first day affected
+    end: date    # last day affected
+    message: str
+
+# Show a notice this many days before the first affected day
+NOTICE_LEAD_DAYS = 7
+
+def active_notices(schedule: VariantSchedule, today: date) -> list[str]:
+    """Messages for changes starting within NOTICE_LEAD_DAYS, or still in effect."""
+    return [
+        n.message
+        for n in schedule.notices
+        if n.start - timedelta(days=NOTICE_LEAD_DAYS) <= today <= n.end
+    ]
+
 def next_weekday_on_or_after(d: date, weekday: int) -> date:
     return d + timedelta(days=(weekday - d.weekday()) % 7)
 

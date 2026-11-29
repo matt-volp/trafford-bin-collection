@@ -82,3 +82,34 @@ def test_nothing_after_rota_ends():
         day_after = date.fromordinal(cfg["end"].toordinal() + 1)
         for b in ("Green", "Grey", "Black", "Blue"):
             assert nxt(weekday, "A", b, day_after) is None
+
+
+from tbc.schedule import active_notices  # noqa: E402
+
+
+def notices(weekday: str, calendar: str, today: date) -> list[str]:
+    return active_notices(get_variant_schedule(weekday, calendar), today)
+
+
+def test_no_notices_in_a_normal_week():
+    for weekday in YEAR_BY_WEEKDAY:
+        for cal in ("A", "B"):
+            assert notices(weekday, cal, date(2026, 12, 1)) == []
+            assert notices(weekday, cal, date(2027, 3, 29)) == []
+
+
+def test_green_suspension_notice_window_mon_to_thu():
+    assert notices("Wednesday", "B", date(2026, 12, 20)) == []
+    assert len(notices("Wednesday", "B", date(2026, 12, 21))) == 1
+    assert "no green bin" in notices("Monday", "A", date(2027, 1, 3))[0]
+    assert notices("Thursday", "A", date(2027, 1, 4)) == []
+
+
+def test_friday_notices_are_calendar_specific():
+    a = notices("Friday", "A", date(2026, 12, 26))
+    b = notices("Friday", "B", date(2026, 12, 26))
+    assert len(a) == 2 and len(b) == 2  # Christmas and New Year both in view
+    assert "grey bin on Tuesday 29 December" in a[0]
+    assert "blue bin on Wednesday 30 December" in b[0]
+    assert notices("Friday", "A", date(2027, 1, 2)) == [a[1]]
+    assert notices("Friday", "B", date(2027, 1, 4)) == []

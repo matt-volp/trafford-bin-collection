@@ -12,7 +12,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from bs4 import BeautifulSoup
 
 from .const import DOMAIN, ALL_BINS
-from .schedule import calculate_next_collection_date, VariantSchedule
+from .schedule import active_notices, calculate_next_collection_date, VariantSchedule
 
 _LOGGER = logging.getLogger(__name__)
 DISRUPTIONS_URL = "https://www.trafford.gov.uk/rubbish-and-recycling/disruptions"
@@ -100,6 +100,7 @@ class TraffordBinCoordinator(DataUpdateCoordinator[dict]):
             "days_until_next": days_until_next,
             "collection_day": collection_day,
             "disruption_notice": disruption_notice,
+            "schedule_notices": active_notices(self._schedule, today),
         }
 
     async def _fetch_disruption_notice(self) -> str | None:

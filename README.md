@@ -78,6 +78,7 @@ Once configured, the integration creates the following entities:
 ### Binary Sensors
 
 - `binary_sensor.service_disruption`: ON when there's a service disruption notice from Trafford Council (includes message in attributes)
+- `binary_sensor.collection_change`: ON from a week before a planned change to your collections until it's over, such as moved or suspended collections at Christmas and New Year (the reason is in the `message` attribute)
 
 ## Contributing
 
