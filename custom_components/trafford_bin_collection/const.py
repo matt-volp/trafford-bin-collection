@@ -11,5 +11,5 @@ BIN_BLUE  = "Blue"
 
 ALL_BINS = [BIN_GREEN, BIN_GREY, BIN_BLACK, BIN_BLUE]
 
-ALLOWED_WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Friday"]
+ALLOWED_WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
 CALENDARS = ["A", "B"]

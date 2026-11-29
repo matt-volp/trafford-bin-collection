@@ -39,7 +39,7 @@ A custom integration for Home Assistant that tracks bin collection schedules for
 1. In Home Assistant, go to **Settings** → **Devices & Services**
 2. Click **+ Add Integration**
 3. Search for "Trafford Bin Collection"
-4. Select your collection **weekday** (Monday, Tuesday, Wednesday, or Friday)
+4. Select your collection **weekday** (Monday, Tuesday, Wednesday, Thursday or Friday)
 5. Select your collection **calendar** (A or B)
 6. Click **Submit**
 
@@ -59,7 +59,7 @@ Once configured, the integration creates the following entities:
 
 **General Collection Information:**
 
-- `sensor.collection_day`: Your collection day (Monday, Tuesday, Wednesday, or Friday)
+- `sensor.collection_day`: Your collection day (Monday, Tuesday, Wednesday, Thursday or Friday)
 - `sensor.next_collection`: Date of the next bin collection
 - `sensor.next_bin_type`: Which bin will be collected next (As the green bin is collected every week, this is omitted from this sensor).
 - `sensor.days_until_next_collection`: Number of days until the next collection
