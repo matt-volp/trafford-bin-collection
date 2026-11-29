@@ -4,7 +4,7 @@
 [![GitHub release](https://img.shields.io/github/release/matt-volp/trafford-bin-collection.svg)](https://github.com/matt-volp/trafford-bin-collection/releases)
 [![License](https://img.shields.io/github/license/matt-volp/trafford-bin-collection.svg)](LICENSE)
 
-A custom integration for Home Assistant that tracks bin collection schedules for Trafford Council, Greater Manchester. Stay on top of your recycling and waste collection days with automated sensors and calendar events.
+A custom integration for Home Assistant that tracks bin collection schedules for Trafford Council, Greater Manchester. Stay on top of your recycling and waste collection days with automated sensors.
 
 ## Features
 
@@ -18,20 +18,20 @@ A custom integration for Home Assistant that tracks bin collection schedules for
 ### HACS (Recommended)
 
 1. Open HACS in your Home Assistant instance
-2. Click on "Integrations"
-3. Click the three dots in the top right corner and select "Custom repositories"
-4. Add the repository URL: `https://github.com/matt-volp/trafford-bin-collection`
-5. Select category: "Integration"
-6. Click "Add"
-7. Search for "Trafford Bin Collection" in HACS
-8. Click "Download"
-9. Restart Home Assistant
+2. Click the three dots in the top right corner and select "Custom repositories"
+3. Add the repository URL: `https://github.com/matt-volp/trafford-bin-collection`
+4. Select type: "Integration"
+5. Click "Add"
+6. Search for "Trafford Bin Collection" in HACS
+7. Click "Download"
+8. Restart Home Assistant
 
 ### Manual Installation
 
-1. Download the latest release from the [releases page](https://github.com/matt-volp/trafford-bin-collection/releases)
-2. Extract the `custom_components/trafford_bin_collection` folder to your Home Assistant's `custom_components` directory
-3. Restart Home Assistant
+1. Download `trafford_bin_collection.zip` from the latest release on the [releases page](https://github.com/matt-volp/trafford-bin-collection/releases)
+2. Create a `trafford_bin_collection` folder inside your Home Assistant's `custom_components` directory
+3. Extract the contents of the zip into that folder, so `manifest.json` is at `custom_components/trafford_bin_collection/manifest.json`
+4. Restart Home Assistant
 
 ## Configuration
 
