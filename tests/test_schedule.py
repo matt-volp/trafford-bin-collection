@@ -101,7 +101,7 @@ def test_no_notices_in_a_normal_week():
 def test_green_suspension_notice_window_mon_to_thu():
     assert notices("Wednesday", "B", date(2026, 12, 20)) == []
     assert len(notices("Wednesday", "B", date(2026, 12, 21))) == 1
-    assert "no green bin" in notices("Monday", "A", date(2027, 1, 3))[0]
+    assert "No green bin" in notices("Monday", "A", date(2027, 1, 3))[0]
     assert notices("Thursday", "A", date(2027, 1, 4)) == []
 
 

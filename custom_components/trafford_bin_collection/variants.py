@@ -31,9 +31,7 @@ _XMAS_2026_GREEN_NOTICE = CollectionNotice(
     start=date(2026, 12, 28),
     end=date(2027, 1, 3),
     message=(
-        "Christmas and New Year: no green bin or caddy collection from 28 December "
-        "to 3 January. Green collections resume the week of 4 January. "
-        "Other bins are collected as normal."
+        "No green bin or caddy collection from 28 December to 3 January."
     ),
 )
 
@@ -105,7 +103,7 @@ YEAR_BY_WEEKDAY: dict[str, dict] = {
                     start=date(2026, 12, 25),
                     end=date(2026, 12, 29),
                     message=(
-                        "Christmas Day: green bin and caddy collected on Monday 28 December, "
+                        "Green bin and caddy collected on Monday 28 December, "
                         "grey bin on Tuesday 29 December."
                     ),
                 ),
@@ -113,7 +111,7 @@ YEAR_BY_WEEKDAY: dict[str, dict] = {
                     start=date(2027, 1, 1),
                     end=date(2027, 1, 3),
                     message=(
-                        "New Year's Day: blue bin collected on Sunday 3 January. "
+                        "Blue bin collected on Sunday 3 January. "
                         "No green bin or caddy collection this week."
                     ),
                 ),
@@ -123,7 +121,7 @@ YEAR_BY_WEEKDAY: dict[str, dict] = {
                     start=date(2026, 12, 25),
                     end=date(2026, 12, 30),
                     message=(
-                        "Christmas Day: green bin and caddy collected on Monday 28 December, "
+                        "Green bin and caddy collected on Monday 28 December, "
                         "blue bin on Wednesday 30 December."
                     ),
                 ),
@@ -131,7 +129,7 @@ YEAR_BY_WEEKDAY: dict[str, dict] = {
                     start=date(2027, 1, 1),
                     end=date(2027, 1, 3),
                     message=(
-                        "New Year's Day: grey bin collected on Sunday 3 January. "
+                        "Grey bin collected on Sunday 3 January. "
                         "No green bin or caddy collection this week."
                     ),
                 ),
